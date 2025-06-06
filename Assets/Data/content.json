@@ -1,20 +1,22 @@
 {
   "pt": {
     "aboutTitle": "Quem Somos",
-    "projectTitle": "Projetos",
-    "projectDescription": "O Projeto Top Performance & Rehab foi realizado no âmbito do projeto final do curso de Programação e Gestão de Sistemas Informáticos (Nível 5) da Academia de Formação ATEC. Este projeto teve como objetivo inicial satisfazer as necessidades de um cliente na construção de um site para um negócio e teve continuidade, para além do período de formação, por parte de Bruno Silva e Nélson Ferreira. O site inclui funcionalidades abrangentes para a gestão de um ginásio que inclui venda de produtos, packs de treino, aulas personalizadas, entre outras.",
-    "footerText": "© 2024 NorthPT Team. Todos os direitos reservados.",
+    "aboutDescription": "Somos a NorthPT Team: Bruno Silva e Nélson Ferreira, dois Full Stack Developers. Desde 2022 que desenvolvemos soluções digitais para pequenos e médios negócios, criando interfaces elegantes, seguras e 100% responsivas. Para além da vertente técnica, valorizamos o contacto direto com o cliente, analisando necessidades e transformando-as em páginas que gerem resultados reais.",
+    "projectsTitle": "Projetos",
+    "projectDescription": "O Top Performance & Rehab foi concebido para responder às necessidades de um ginásio moderno. Criámos uma plataforma com funcionalidades completas: gestão de clientes e funcionários, venda de produtos e packs de treino, agendamento de aulas personalizadas e conteúdos exclusivos. Tudo pensado para otimizar a experiência dos utilizadores e facilitar a administração diária do negócio.",
     "visitWebsiteButton": "Visitar Site",
-    "contactTitle": "Contacta-nos",
-    "contactMessage": "Entre em contato connosco para mais informações."
+    "footerText": "© 2024 NorthPT Team. Todos os direitos reservados.",
+    "contactTitle": "Contacte-nos",
+    "contactMessage": "Se pretende criar ou renovar a presença online do seu negócio, fale connosco. Oferecemos consultoria personalizada e orçamento sem compromisso. Envie-nos uma mensagem e responderemos rapidamente."
   },
   "en": {
     "aboutTitle": "About Us",
-    "projectTitle": "Projects",
-    "projectDescription": "The Top Performance & Rehab project was completed as part of the final assignment for the Computer Systems Programming and Management course (Level 5) at the ATEC Training Academy. The initial objective of this project was to meet the requirements of a client in developing a website for a business. Following the conclusion of the training period, Bruno Silva and Nélson Ferreira continued the project. The website offers a comprehensive suite of features for managing a gym, including product sales, training packs, personalised classes and more.",
-    "footerText": "© 2024 NorthPT Team. All rights reserved.",
+    "aboutDescription": "We are NorthPT Team: Bruno Silva and Nélson Ferreira, two Full Stack Developers. Since 2022, we have been building digital solutions for small and medium businesses, designing elegant, secure and fully responsive interfaces. Beyond the technical side, we value direct client contact—analyzing requirements and turning them into websites that deliver real results.",
+    "projectsTitle": "Projects",
+    "projectDescription": "Top Performance & Rehab was created to meet the needs of a modern gym. We developed a platform with complete functionality: member management, product sales and training packages, personalized class scheduling and exclusive content. Everything designed to optimize the user experience and simplify day-to-day management of the business.",
     "visitWebsiteButton": "Visit Website",
+    "footerText": "© 2024 NorthPT Team. All rights reserved.",
     "contactTitle": "Contact Us",
-    "contactMessage": "Get in touch with us for more information."
+    "contactMessage": "If you want to create or refresh your business’s online presence, get in touch with us. We offer personalized consultancy and a no-strings-attached quote. Send us a message and we’ll respond promptly."
   }
 }

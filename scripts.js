@@ -37,7 +37,7 @@ function switchLanguage(language) {
     loadContent(language);
 }
 
-function loadContent(language) {
+function loadContent(lang) {
     fetch('Assets/Data/content.json')
         .then(response => {
             if (!response.ok) {
@@ -47,13 +47,15 @@ function loadContent(language) {
         })
         .then(data => {
             console.log('Conteúdo carregado:', data);
-            const content = data[language];
-            document.getElementById('about-title').innerText = content.aboutTitle;
-            document.getElementById('project-title').innerText = content.projectTitle;
-            document.getElementById('project-description').innerText = content.projectDescription;
-            document.getElementById('footer-text').innerText = content.footerText;
-            document.getElementById('contact-title').innerText = content.contactTitle;
-            document.getElementById('contact-message').innerText = content.contactMessage;
+            const content = data[lang];
+            document.getElementById('about-title').innerText = data[lang].aboutTitle;
+            document.getElementById('about-description').innerText = data[lang].aboutDescription;
+            document.getElementById('project-title').innerText = data[lang].projectsTitle;
+            document.getElementById('project-description').innerText = data[lang].projectDescription;
+            document.getElementById('visit-website-button').innerText = data[lang].visitWebsiteButton;
+            document.getElementById('contact-title').innerText = data[lang].contactTitle;
+            document.getElementById('contact-message').innerText = data[lang].contactMessage;
+            document.getElementById('footer-text').innerText = data[lang].footerText;
 
             const visitWebsiteButton = document.querySelector('.view-button');
             visitWebsiteButton.innerText = content.visitWebsiteButton;

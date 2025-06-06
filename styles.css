@@ -90,6 +90,10 @@ body.dark-mode .card p {
     color: #d1d5db;
 }
 
+body.dark-mode #about-description {
+    color: #d1d5db;
+}
+
 .footer {
     background-color: white;
     color: #6b7280;
